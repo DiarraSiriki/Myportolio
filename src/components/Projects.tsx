@@ -44,9 +44,7 @@ export function Projects() {
             <p className="m-0 max-w-[520px] leading-relaxed text-muted">{project.description}</p>
             <div className="my-3.5 flex flex-wrap gap-x-2.5 gap-y-1.5">{project.tags.map((tag) => <span className="rounded-full bg-bg px-2 py-[5px] text-[11px] text-muted" key={tag}>{tag}</span>)}</div>
             <div className="mt-auto flex flex-wrap items-center gap-2 pt-2">
-              {project.codeLink
-                ? <a className="inline-flex min-h-10 items-center gap-2 rounded-lg border border-accent/50 bg-accent px-4 text-sm font-semibold text-[#181512] no-underline shadow-sm transition-all hover:-translate-y-0.5 hover:border-accent hover:bg-[#d99a77] hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent" href={project.codeLink} target="_blank" rel="noopener noreferrer"><CodeXml size={17} aria-hidden="true" />Code source<ArrowUpRight size={15} aria-hidden="true" /></a>
-                : <span className="text-xs text-muted">Lien bientôt disponible</span>}
+              {project.codeLink && <a className="inline-flex min-h-10 items-center gap-2 rounded-lg border border-accent/50 bg-accent px-4 text-sm font-semibold text-[#181512] no-underline shadow-sm transition-all hover:-translate-y-0.5 hover:border-accent hover:bg-[#d99a77] hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent" href={project.codeLink} target="_blank" rel="noopener noreferrer"><CodeXml size={17} aria-hidden="true" />Code source<ArrowUpRight size={15} aria-hidden="true" /></a>}
               {project.demoLink && <a className="inline-flex min-h-10 items-center gap-1.5 rounded-lg border border-line bg-bg px-4 text-sm font-semibold text-text no-underline transition-colors hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent" href={project.demoLink} target="_blank" rel="noopener noreferrer">Démo<ArrowUpRight size={15} aria-hidden="true" /></a>}
             </div>
           </article>
