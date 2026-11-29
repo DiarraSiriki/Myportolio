@@ -33,5 +33,6 @@ export const projects: Project[] = [
     description: "Ce site, que je construis avec React et TypeScript pour présenter mon travail.",
     category: "front",
     tags: ["React", "TypeScript", "Tailwind CSS", "shadcn/ui"],
+    demoLink: "https://myportolio.sdiarrassouba075.workers.dev",
   },
 ]
